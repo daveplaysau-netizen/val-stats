@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Agent Ledger</title>
+  <meta name="description" content="Agent Ledger: a personal, opt-in stats tracker for your own VALORANT matches.">
+  <meta name="theme-color" content="#0e1116">
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app" onclick="event.preventDefault(); document.getElementById('app').focus();">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="Agent Ledger home">
+        <img src="icons/logo.svg" alt="" width="28" height="28">
+        <span>Agent Ledger</span>
+      </a>
+      <span class="demo-badge" id="demo-badge" hidden title="This prototype shows sample data, not real match history.">Demo data</span>
+
+      <nav class="top-nav signed-in-only" aria-label="Main">
+        <a href="#/dashboard" data-nav="/dashboard">Dashboard</a>
+        <a href="#/matches" data-nav="/matches">Matches</a>
+        <a href="#/agents" data-nav="/agents">Agents</a>
+        <a href="#/maps" data-nav="/maps">Maps</a>
+        <a href="#/rank" data-nav="/rank">Rank</a>
+      </nav>
+
+      <a class="account-chip signed-in-only" href="#/account" data-nav="/account" aria-label="Your account">
+        <span class="avatar" aria-hidden="true"></span>
+        <span class="account-name" id="account-name">Account</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Legal">
+      <a href="#/terms">Terms of Service</a>
+      <a href="#/privacy">Privacy Policy</a>
+      <a href="mailto:agentledger.app@gmail.com">Contact</a>
+    </nav>
+    <p class="legal">
+      Agent Ledger isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games
+      or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all
+      associated properties are trademarks or registered trademarks of Riot Games, Inc.
+    </p>
+  </footer>
+
+  <nav class="bottom-nav signed-in-only" aria-label="Main">
+    <a href="#/dashboard" data-nav="/dashboard">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4zm0 7h6v-5H4zm10 0h6v-9h-6zm0-16v5h6V4z"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#/matches" data-nav="/matches">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+      <span>Matches</span>
+    </a>
+    <a href="#/agents" data-nav="/agents">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v1h16v-1c0-3-4-5-8-5z"/></svg>
+      <span>Agents</span>
+    </a>
+    <a href="#/maps" data-nav="/maps">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 9 3 3 5v16l6-2 6 2 6-2V3zm0 13.8-6-2V5.2l6 2z"/></svg>
+      <span>Maps</span>
+    </a>
+    <a href="#/rank" data-nav="/rank">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8v4h2V3h-8v2h4l-6 6-4-4-8 8z"/></svg>
+      <span>Rank</span>
+    </a>
+  </nav>
+</body>
+</html>
